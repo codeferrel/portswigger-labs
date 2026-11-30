@@ -6,5 +6,5 @@ The database contains a different table called users, with columns called userna
 
 To solve the lab, log in as the administrator user. 
 ![before solve](image/sql11b.png)
-To solve this lab we should identify the tracking id  , use payload like tracking 'and 1=1-- to identify id is exist because 1=1 always true and if we chnage 1=0-- is false because id is not exist.
+To solve this lab we should identify the tracking id  , use simle payload like, tracking 'and 1=1-- to identify id is exist because 1=1-- always true and if we change 1=0-- is false because id is not exist.
 ![proses](image/sql11p1.png)
