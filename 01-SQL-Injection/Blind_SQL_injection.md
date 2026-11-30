@@ -5,3 +5,6 @@ The results of the SQL query are not returned, and no error messages are display
 The database contains a different table called users, with columns called username and password. You need to exploit the blind SQL injection vulnerability to find out the password of the administrator user.
 
 To solve the lab, log in as the administrator user. 
+![before solve](image/sql11b.png)
+To solve this lab we should identify the tracking id  , use payload like tracking 'and 1=1-- to identify id is exist because 1=1 always true and if we chnage 1=0-- is false because id is not exist.
+![proses](image/sql11p1.png)
