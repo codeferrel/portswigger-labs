@@ -24,7 +24,7 @@ administrator user is exists
 'and (select substring(password,1,1) from users where username='administrator')='a'--
 Because  I use the Community Edition, it takes a bit longer to complete the brute force.
 ![Bruce force](image/sql11bruce.png)
-Because when we use intruder it's take a long time so i use burp intruder
+Because when we use intruder it's take a long time so i use burp Turbo intruder
 ![Burpforce](image/sql11i.png)
 the password is=ezngbh91sjxzyvz1pqll
 And Boom After take a long time finally we solve the lab
